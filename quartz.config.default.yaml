@@ -1,14 +1,15 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: GF Fitness Migrate
+  baseUrl: Lord-Lexus.github.io/gf_fitness_quartz
+  port: 8888
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
   prefetch: viewport
   analytics:
     provider: plausible
-  locale: en-US
-  baseUrl: quartz.jzhao.xyz
+  locale: ru-RU
   ignorePatterns:
     - private
     - templates
@@ -97,9 +98,9 @@ plugins:
     enabled: false
     order: 92
   - source: "@quartz-themes/core"
-    enabled: false
+    enabled: true
     options:
-      theme: Tokyo Night
+      theme: Blue Topaz
       mode: both
   - source: "@quartz-community/explicit-publish"
     enabled: false
