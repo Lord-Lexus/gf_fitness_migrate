@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
   pageTitle: GF Fitness Migrate
-  baseUrl: Lord-Lexus.github.io/gf_fitness_quartz
+  baseUrl: lord-lexus.github.io/gf_fitness_migrate
   port: 8888
   pageTitleSuffix: ""
   enableSPA: true
